@@ -1,4 +1,4 @@
-# Language - A list of the known tongues and the people who speak it
+### A list of the known tongues and the people who speak it
 
 * **Animal chatter** - Intelligent animals have learned how to communicate cross-species, some people have learned this skill too. The ‘language’ uses body movements to communicate more than it uses vocal sounds, because of this many scholars argue that animal chatter is not a real language.
 * **Lingua** - Also known as common. Originally a trading language, Lingua has become an essential language for any traveler. This language is older than humans and so has been adopted by them as their mother tongue.
