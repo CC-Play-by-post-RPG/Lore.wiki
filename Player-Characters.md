@@ -1,4 +1,4 @@
-Playable characters, or "PC's", are the characters that can be controlled by the members of the play by post RPG other than the game master; though the game master may sparingly take control of PC's, such as if their user becomes inactive in order to exit the character from the game.
+Player characters, or "PC's", are the characters that are controlled by the members of the play by post RPG other than the game master; though the game master may sparingly take control of PC's, such as if their user becomes inactive in order to exit the character from the game.
 
 ## Common knowledge
 
@@ -21,6 +21,11 @@ Below is a list of all characters in the play by post RPG. A character should on
 * [[X-170]]
 * [[William Bard]]
 * [[Zero]]
+
+<!---
+### Pending characters
+just an idea
+--->
 
 ### Retired characters
 
