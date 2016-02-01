@@ -1,0 +1,30 @@
+Playable characters, or "PC's", are the characters that can be controlled by the members of the play by post RPG other than the game master; though the game master may sparingly take control of PC's, such as if their user becomes inactive in order to exit the character from the game.
+
+## Common knowledge
+
+In general, not everything about other characters will be common knowledge. Faith and motives are good examples of things that are usually difficult to notice. Other facts tend to be clear but can be hidden, such as: their gender and race, and their appearance.
+
+The only thing that another character can instantly know is someone else's atire. All other information in the character sheet would be discovered over time from interacting with and/or observing the character.
+
+## List of characters
+
+Below is a list of all characters in the play by post RPG. A character should only be added to this list once they are approved by the game master.
+
+### Active characters
+
+* [[Arcum Sagitta]]
+* [[Henry]]
+* [[Nicodemus Björn]]
+* [[Pulse]]
+* [[Sandwich]]
+* [[The Scribam]]
+* [[X-170]]
+* [[William Bard]]
+* [[Zero]]
+
+### Retired characters
+
+* [[Brannens Chalktapper]]
+* [[Jacob Harrison]]
+* [[Matthias Knight]]
+* [[Night­-Wanderer]]
