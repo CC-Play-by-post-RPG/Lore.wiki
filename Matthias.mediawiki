@@ -1,0 +1,65 @@
+{|
+! Forum username || KnightMiner
+|-
+! Name || Matthias Knight
+|-
+! Nickname || Matthias
+|-
+! Gender || Male
+|-
+! Race || Half-breed: part elf, part human
+|-
+! Class || Knight
+|-
+! Faith || [[Tueri]] - The Great Protector
+|}
+
+== Motives ==
+
+Having to flee [[Elendar]] where he was born and grew up in, Matthias is both without home and employment. He is now searching for a purpose and a place to call home, and he figures the best place to start would be an adventure.
+
+== Appearance ==
+
+Matthias has dark brown hair, light skin, blue eyes, and a bit of stubble from a beard. Despite being part elf, his appearance is still that of a human, with few similarities to an elf.
+
+=== Attire ===
+
+Matthias wears a lightweight chain mail which covers most of his body, save his hands, feet, and head. Over that he wears a white tunic with a red cross, and a brown belt. He also wears a small white shield on his right wrist. He also wears large black boots and a black glove on his right hand.
+
+== Inventory ==
+
+Other than a small handbag containing standard survival stuff (matches, bits of food, a small bag of silver and gold coins), Matthias has only three notable items:
+
+* A transparent red glowing stone, called a Firestone. It is made from an elemental crystal with an eternal fire cast inside of it. The fire slowly charges the stone, but if the stone is used too much, it will run out of energy, blackening it and requiring it to recharge for several hours.
+* A medium sized axe with a small white elemental stone on top, which he forged himself. The stone can be charged with any elemental energy, usually from the Firestone. If charged with energy from another source, it is a bit slower, plus it may reject the energy (especially if the energy is a cold element like ice, as the axe is used to fire)
+* A silver ring given to him by his father. It is said to be able to bring him where he needs to be, but it shows no direct signs of magical abilities
+
+== Skills ==
+=== Pros ===
+
+Being part elf, Matthias is more athletic and has a longer lifespan than most humans. He also has a decent knowledge of magic, allowing him to wield the Firestone and avoid some common magical attacks. He has also had a large amount of training as a king's knight.
+
+=== Cons ===
+
+Due to his increased athleticism, he tires out much quicker even from less strenuous tasks. Also, despite having a decent knowledge of magic, Matthias has little ability to actually use magic and is often weaker to magic should he get attacked with it. He also commonly speaks before thinking, which leads him into some rough situations.
+
+=== Combat ===
+
+Matthias is skilled with his axe. He tends to charge it using the Firestone, giving it a magical edge and the ability to do small fire blasts. Matthias can also directly use the Firestone to do a stronger, wider spread blast, which while being a more powerful attack, doing so will often burn's Matthias's hands and rapidly depletes the stone energy, requiring the the stone to recharge for a few hours.
+
+== History ==
+=== Early ===
+
+Matthias's father was an light elf who was prone to wander from the elven palace. Upon one of these wandering, he met and fell in love with a human woman. He was then informed that he must leave the palace if he ever wanted to marry this human, so he and the woman married and settled down in a small village near a castle, where they had a son and named him Matthias.
+
+Matthias grew to be a skilled knight and quickly rose through the ranks, until he was in the highest order of the kingdom. The king then died and his son who inherited the kingdom was corrupt, and he wanted Matthias to help him with his rule of tyranny as an iron fist. After Matthias refused to help, he ordered Matthias's parent brought to the castle and murdered. As his father was about to die, he gave Matthias a silver ring, claiming it would lead him where he needed to be, and whispered of a chest in the attic. Matthias fled the castle managed to reach his house unfollowed. Then, using the ring as a key, he opened the chest, and inside he found his father's journal, which told him the story of how he met Matthias's mother, and of another item in the chest, the Firestone. Matthias then took those two things from the chest, and also took some food and his bag of gold, and fled from the kingdom.
+
+=== Entrance ===
+
+Matthias received summons from [[William|William Bard]] who wished to speak with him on an urgent matter. Matthias knew that William wished to talk to him about returning to Elendar, though since he did not know of the new urgency, he delayed  by first going to the town [[Elarshi]].
+
+In Elarshi, Matthias discovered a group of travelers, who were following the last words of a dying man: "The dead walk".
+
+=== Exit ===
+
+After traveling with the party for awhile, Matthias eventually reached the town of [[Vingara]] where William was staying, and was given a letter from Captain Jessica Anders stating that the king of Elendar died without an heir, and Matthias's help was needed immediately to help prevent civil war.
