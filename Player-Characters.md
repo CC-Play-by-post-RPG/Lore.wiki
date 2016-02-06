@@ -12,14 +12,14 @@ Below is a list of all characters in the play by post RPG. A character should on
 
 ### Active characters
 
-* [[Arcum Sagitta]]
+* [[Arcum Sagitta|Arcum]]
 * [[Henry]]
-* [[Nicodemus Björn]]
+* [[Nicodemus Björn|Nico]]
 * [[Pulse]]
 * [[Sandwich]]
 * [[The Scribam]]
-* [[X-170]]
-* [[William Bard]]
+* X-170 a.k.a. [[Maxris]]
+* [[William Bard|William]]
 * [[Zero]]
 
 <!---
@@ -29,7 +29,7 @@ just an idea
 
 ### Retired characters
 
-* [[Brannens Chalktapper]]
-* [[Jacob Harrison]]
-* [[Matthias Knight]]
+* [[Brannens Chalktapper|Bran]]
+* [[Jacob Harrison|Jacob]]
+* [[Matthias Knight|Matthias]]
 * [[Night­-Wanderer]]
