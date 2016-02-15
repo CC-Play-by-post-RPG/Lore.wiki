@@ -1,5 +1,6 @@
 #### [[Home]]
 #### World
+* [[Bestiary]]
 * [[Currency]]
 * [[Language]]
 * [[Prophecies and Legends]]
