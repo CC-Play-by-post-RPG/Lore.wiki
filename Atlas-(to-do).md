@@ -4,9 +4,9 @@ various locations in the world
 
 Please respect the nesting as below:
 * planet
-* * country/kingdom
-* * * town/village/city
-* * * * buildings
+ * country/kingdom
+   * town/village/city
+     * buildings
 
 # Sasara
 The planet that our story is set, a world of magic and science ruled by very real gods.
