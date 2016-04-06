@@ -1,3 +1,3 @@
-The contents of this wiki are covered by the Creative Commons Attribution-ShareAlike 4.0 International Public License.
+<a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
 
-Please see [license.txt](https://github.com/CC-Play-by-post-RPG/Lore/blob/master/LICENSE.txt) for more information
+Please see [license.txt](https://github.com/CC-Play-by-post-RPG/Lore/blob/master/LICENSE.txt) for the full license.
