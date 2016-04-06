@@ -10,6 +10,14 @@ Please respect the nesting as below:
 
 # Sasara
 The planet that our story is set, a world of magic and science ruled by very real gods.
+##The Ancients
+
+Both the name of a long gone kingdom and the name of its people.
+
+Not much is known about The Ancients, not even what they called themselves. Their disappearance from Sasara is also a mystery, the popular theory is that some unknown event killed them all, however a significant amount of people belive that they transcended this world. All that remains to tell their history is the highly advanced techno-magical ruins and artefacts that they left behind.
+
+One of these techno-magical ruins are the communication nodes which linked all their cities together. These nodes used to be spread throughout the world but time and negligence has caused this network to break down, some still work though and may still prove useful.
+
 ## Unnamed Country/Kingdom - suggestions welcome
 ### Vingara
 The nearest town to Elarshi 
