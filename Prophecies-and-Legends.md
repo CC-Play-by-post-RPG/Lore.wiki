@@ -8,6 +8,6 @@ It is commonly believed that in olden times of need the gods gave mortals who im
 
 Some of the most famous of these legends featured weapon and armour relics given to their mortal custodians by [Tueri](https://github.com/CC-Play-by-post-RPG/Lore/wiki/Deities#tueri---the-great-protector) to help protect their people from a threat.
 
-
-
+### Fire stone
+https://docs.google.com/document/d/1z7oHeE8DgwMUUcIMLKEGTXWjBS4kVHTZ8K9gJXmtd_4/edit
 
