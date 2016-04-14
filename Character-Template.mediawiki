@@ -2,9 +2,9 @@
 
 ''For this template to work on your character's article, make sure you have the edit mode set to "MediaWiki" rather than "Markdown", as Markdown's tables are dumb and don't allow practical styling.''
 
-''Additionally, if any of the fields in the "infobox" do not apply to your character (for example, they do not have a nick name), remove the field. Otherwise if the field does apply but is secret (either from the audience or even the character themselves), write "Unknown" in italics (so it is obvious that it is not literally the word "Unknown"''
+''Additionally, if any of the fields in the "infobox" do not apply to your character (for example, they do not have a nick name), remove the field. Otherwise if the field does apply but is secret (either from the audience or even the character themselves), write "Unknown" in italics (so it is obvious that it is not literally the word "Unknown")''
 
-''If you are stumped for ideas, [http://www.springhole.net/writing_roleplaying_randomators/index.html this random generator may help''
+''If you are stumped for ideas, [http://www.springhole.net/writing_roleplaying_randomators/index.html this random generator may help]''
 
 ----
 
@@ -44,7 +44,7 @@
 * Bard
 * Sage''
 |-
-! Faith || ''What gods does your character worship or what major beliefs do they follow? For some ideas, see [https://en.wikipedia.org/wiki/List_of_Dungeons_%26_Dragons_deities here]'' (please take just the role, names will be assigned based on the role later)''
+! Faith || ''What gods does your character worship or what major beliefs do they follow? For some ideas, see [https://en.wikipedia.org/wiki/List_of_Dungeons_%26_Dragons_deities here] (please take just the role, names will be assigned based on the role later)''
 |}
 
 == Motives ==
@@ -63,11 +63,11 @@
 
 == Inventory ==
 
-''What does your character generally keep with them, such as traveling provisions or weapons. Note that you don't need to constantly update this part as the story progresses, it is just to give a general idea of how prepared your character is based on the circumstance.
+''What does your character generally keep with them, such as traveling provisions or weapons. Note that you don't need to constantly update this part as the story progresses, it is just to give a general idea of how prepared your character is based on the circumstance.''
 
 == Skills ==
 
-''The sections below describe a bit about what your character can do. ''
+''The sections below describe a bit about what your character can do.''
 
 === Pros ===
 
