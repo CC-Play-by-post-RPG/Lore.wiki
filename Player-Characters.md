@@ -33,3 +33,7 @@ just an idea
 * [[Jacob Harrison|Jacob]]
 * [[Matthias Knight|Matthias]]
 * [[Night­-Wanderer]]
+
+## Creating a character
+
+To create a character, first copy the [[Character Template]] on to a new article under their nick name. Once you think your character is ready to join, add their name to the pending characters list and send the game master a message on the ComputerCraft forums to get your character approved. Once they are approved, you are ready to join the RPG.
