@@ -1,0 +1,99 @@
+''Click edit on this page and copy it's code into an article titled with your character's name (normally nick name rather than full name). All notes in italics should be replaced with your own information, and these two notes at the top deleted.''
+
+''For this template to work on your character's article, make sure you have the edit mode set to "MediaWiki" rather than "Markdown", as Markdown's tables are dumb and don't allow practical styling.''
+
+''Additionally, if any of the fields in the "infobox" do not apply to your character (for example, they do not have a nick name), remove the field. Otherwise if the field does apply but is secret (either from the audience or even the character themselves), write "Unknown" in italics (so it is obvious that it is not literally the word "Unknown"''
+
+''If you are stumped for ideas, [http://www.springhole.net/writing_roleplaying_randomators/index.html this random generator may help''
+
+----
+
+{|
+! Forum username || ''Your username on the ComputerCraft Forums, this helps identify who should be controlling the character''
+|-
+! Name || ''Full character name. You make find an online name generator useful, or a name in another language (such as "Lupus" which means wolf in Latin)''
+|-
+! Alias || ''Work name, usually used if your character's real name is unknown''
+|-
+! Nicknames || ''A list of nicknames your character uses. If your only have once nickname change the field title to reflect that''
+|-
+! Gender || ''Male, Female, or Unknown''
+|-
+! Race || ''Character's race. Some general ideas are below, though feel free to add a region to their race as well (e.g. a woodland elf rather than just an elf):
+* Human
+* Elf
+* Dwarf
+* Halfling
+* Orc
+* Gnome
+* Half breed (combination of multiple races, specify both)
+* Beast-man (humanoid animal, specific the animal part)
+* Smart beast (an animal that has become sentient, again specify the animal)
+* Construct (magical robot, may or may not be humanoid)''
+|-
+! Class || ''What class your character best fits in, normally based on abilities. Some ideas are below, and more ideas can be found from fantasy RPG class lists
+* Warrior
+* Knight
+* Barbarian
+* Ranger
+* Rogue
+* Cleric
+* Paladin
+* Mage
+* Druid
+* Bard
+* Sage''
+|-
+! Faith || ''What gods does your character worship or what major beliefs do they follow? For some ideas, see [https://en.wikipedia.org/wiki/List_of_Dungeons_%26_Dragons_deities here]'' (please take just the role, names will be assigned based on the role later)''
+|}
+
+== Motives ==
+
+''Describe what drives your character, such as do they have a current long term goal? Are they following the will of their god or king? Are they looking for a motive? (well, other than the motive of motive-hunting)''
+
+== Appearance ==
+
+''Describe how your character looks, such as shape and size, face, hair, and eye color, and other distinguishing features. Keep the character's appearance PG or they will not be accepted.''
+
+=== Attire ===
+
+''Describe what your character normally wears. Do they wear heavy or light armor? Normal civilian clothes? What material makes their attire? What weapons do they carry?''
+
+''If your character is an animal, do they wear anything over their skin/fur? (such as a belt or satchel)''
+
+== Inventory ==
+
+''What does your character generally keep with them, such as traveling provisions or weapons. Note that you don't need to constantly update this part as the story progresses, it is just to give a general idea of how prepared your character is based on the circumstance.
+
+== Skills ==
+
+''The sections below describe a bit about what your character can do. ''
+
+=== Pros ===
+
+''What is your character good at? Do they have combat training? Intelligence? Do they have unusual magical abilities?''
+
+''Try to keep pros related to your character's class''
+
+=== Cons ===
+
+''What is your character bad at? Are they physically weak? Do they have a drinking problem? Does their magic cause extreme weariness?''
+
+''Try to keep cons on a one-to-one ratio to pros, and keep them to a similar level of usefulness (basically, don't say your character is great at all forms of combat but cannot dance well)''
+
+=== Combat ===
+
+''Describe a bit of what your character does in battle here. Do they fight with a sword, a club, or maybe their fists? Do they tend to prefer fire spells, or maybe keep in the background as a healer?''
+
+== History ==
+=== Early ===
+
+''This section contains general history relating to your character, such as where they were born and raised, and how they learned or gained their abilities or found their special items. Feel free to leaves parts of this as secret, but make sure to have some history.''
+
+=== Entrance ===
+
+''This section contains details on how your character joined the party, such as why they were at the place where the party found them or how come they chose to join the party. This section may be omitted before your character joins the party.''
+
+=== Exit ===
+
+''If your character has left the adventure, briefly explain why they left here.''
