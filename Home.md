@@ -4,6 +4,8 @@ Please help with porting all of the content from [google drive](https://drive.go
 
 Pages with (to do) are empty and need their content ported still
 
+We have a char sheet template on the wiki now, more instructions on it's page: https://github.com/CC-Play-by-post-RPG/Lore/wiki/Character-Template
+
 What's left to port:
 * Char sheets:
  * CaosTECH: Arcum Sagitta
@@ -17,4 +19,3 @@ What's left to port:
 * Retired Characters:
  * Bomb Bloke: Brannens "Bran" Chalktapper
  * cptdeath58: Jacob Harrison
- * Lupus590: Night-Wanderer
