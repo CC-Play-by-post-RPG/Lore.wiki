@@ -42,7 +42,7 @@ To create a character, first copy the [[Character Template]] on to a new article
 
 #### Don't have github?
 
-Accounts are free, but if you don't want one then just send a filled in [[Character Template]] with the notification PM like above. I would advice saying that you want your character added to the wiki (the GM may not realise that you're missing).
+Accounts are free, but if you don't want one then just send a filled in [[Character Template]] with the notification PM (See below). I would advice saying that you want your character added to the wiki (the GM may not realise that you're missing).
 
 ### Character approval process
 
