@@ -16,18 +16,17 @@ Below is a list of all characters in the play by post RPG. A character should on
 
 * [[Arcum Sagitta|Arcum]]
 * [[Henry]]
-* [[Nicodemus Björn|Nico]]
+* [[Nicodemus 'Nico' Björn|Nico]]
 * [[Pulse]]
 * [[Sandwich]]
 * [[The Scribam]]
-* X-170 a.k.a. [[Maxris]]
+* [[X-170 a.k.a. Maxris|Maxris]]
 * [[William Bard|William]]
 * [[Zero]]
 
-<!---
+
 ### Pending characters
-just an idea
---->
+Made a new character? Add them here.
 
 ### Retired characters
 
@@ -38,4 +37,10 @@ just an idea
 
 ## Creating a character
 
-To create a character, first copy the [[Character Template]] on to a new article under their nick name. Once you think your character is ready to join, add their name to the pending characters list and send the game master a message on the ComputerCraft forums to get your character approved. Once they are approved, you are ready to join the RPG.
+To create a character, first copy the [[Character Template]] on to a new article under their nick name. Once you think your character is complete (all entries except history-entrance and history-exit are filled), come back to this page and add them under pending characters (If you don't know how to do this then don't worry it's not required, it just makes things easier later).
+
+Next you need to get your character approved (this is a process that every character has gone through), simply make an issue on the repo with a link to your character and wait for a reply from [Lupus590](https://github.com/lupus590) who is the Game Master. Or if you prefer, you may want to instead [PM the GM](http://www.computercraft.info/forums2/index.php?/user/17527-lupus590/) via the forums, just make sure that the subject has "RPG" in it somewhere.
+
+### Creating a character without a github account
+
+Don't have a github account and don't want one? Just send a filled in [[Character Template]] with the notification PM like above, I would advice saying that you want your character added to the wiki (the GM may not realise that you're missing).
