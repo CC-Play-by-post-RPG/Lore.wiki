@@ -32,7 +32,7 @@ just an idea
 * [[Brannens Chalktapper|Bran]]
 * [[Jacob Harrison|Jacob]]
 * [[Matthias Knight|Matthias]]
-* [[Night­-Wanderer]]
+* [[Night-Wanderer]]
 
 ## Creating a character
 
