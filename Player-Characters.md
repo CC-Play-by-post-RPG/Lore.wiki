@@ -36,11 +36,15 @@ Made a new character? Add them here.
 * [[Night-Wanderer]]
 
 ## Creating a character
+### Filling the character template
 
 To create a character, first copy the [[Character Template]] on to a new article under their nick name. Once you think your character is complete (all entries except history-entrance and history-exit are filled), come back to this page and add them under pending characters (If you don't know how to do this then don't worry it's not required, it just makes things easier later).
 
+#### Don't have github?
+
+Accounts are free, but if you don't want one then just send a filled in [[Character Template]] with the notification PM like above. I would advice saying that you want your character added to the wiki (the GM may not realise that you're missing).
+
+### Character approval process
+
 Next you need to get your character approved (this is a process that every character has gone through), simply make an issue on the repo with a link to your character and wait for a reply from [Lupus590](https://github.com/lupus590) who is the Game Master. Or if you prefer, you may want to instead [PM the GM](http://www.computercraft.info/forums2/index.php?/user/17527-lupus590/) via the forums, just make sure that the subject has "RPG" in it somewhere.
 
-### Creating a character without a github account
-
-Don't have a github account and don't want one? Just send a filled in [[Character Template]] with the notification PM like above, I would advice saying that you want your character added to the wiki (the GM may not realise that you're missing).
