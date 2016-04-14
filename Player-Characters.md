@@ -4,7 +4,9 @@ Player characters, or "PC's", are the characters that are controlled by the memb
 
 In general, not everything about other characters will be common knowledge. Faith and motives are good examples of things that are usually difficult to notice. Other facts tend to be clear but can be hidden, such as: their gender and race, and their appearance.
 
-The only thing that another character can instantly know is someone else's atire. All other information in the character sheet would be discovered over time from interacting with and/or observing the character.
+The only thing that another character can instantly know is someone else's attire. All other information in the character sheet would be discovered over time from interacting with and/or observing the character.
+
+In summary, be careful that you don't post something which your character wouldn't know because you as a player read another's character sheet.
 
 ## List of characters
 
