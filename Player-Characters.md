@@ -48,3 +48,12 @@ Accounts are free, but if you don't want one then just send a filled in [[Charac
 
 Next you need to get your character approved (this is a process that every character has gone through), simply make an issue on the repo with a link to your character and wait for a reply from [Lupus590](https://github.com/lupus590) who is the Game Master. Or if you prefer, you may want to instead [PM the GM](http://www.computercraft.info/forums2/index.php?/user/17527-lupus590/) via the forums, just make sure that the subject has "RPG" in it somewhere.
 
+### Ready to play
+
+Once your character has been approved, they are ready to join the party, you can do this when and how you like.
+
+Just like in real life first impressions are important, you may want to spend a bit of time capturing the essence of your character in your joining post. Thief like characters may want to make an interesting appearance by being caught pick pocketing another PC (make sure to ask for the player's permission first).
+
+Try to be aware of your location and give a hint of what your character was doing there before encountering the party, this may require waiting for the best opportunity to make your post (such as waiting for the party to visit a town again). If you believe that the party are not going to naturally go towards a situation where you want to introduce your character then you could [message Lupus590](http://www.computercraft.info/forums2/index.php?/user/17527-lupus590/) to nudge them for you (or you could post out of character and ask for ideas, some of them may get their character to go to that place for you).
+
+We currently have a rule where it's implied that the party introduces themselves to the new character. This is due to it taking quite a long time in the past, new characters can still do their own introductions though.
