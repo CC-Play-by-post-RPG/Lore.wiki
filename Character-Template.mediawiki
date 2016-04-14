@@ -1,4 +1,4 @@
-''Click edit on this page and copy it's code into an article titled with your character's name (normally nick name rather than full name). All notes in italics should be replaced with your own information, and these two notes at the top deleted.''
+''Click edit on this page and copy it's code into an article titled with your character's name (normally nick name rather than full name). All notes in italics should be replaced with your own information, and these notes above the line at the top deleted.''
 
 ''For this template to work on your character's article, make sure you have the edit mode set to "MediaWiki" rather than "Markdown", as Markdown's tables are dumb and don't allow practical styling.''
 
