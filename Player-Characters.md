@@ -1,4 +1,4 @@
-Player characters, or "PC's", are the characters that are controlled by the members of the play by post RPG other than the game master; though the game master may sparingly take control of PC's, such as if their user becomes inactive in order to exit the character from the game.
+Player characters, or "PCs", are the characters that are controlled by the members of the play by post RPG other than the game master; though the game master may sparingly take control of PC's, such as if their user becomes inactive in order to exit the character from the game.
 
 ## Common knowledge
 
