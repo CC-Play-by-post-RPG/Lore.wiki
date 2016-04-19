@@ -9,7 +9,7 @@
 |-
 ! Race || Human
 |-
-! Class || Elf
+! Class || Mage
 |-
 ! Faith || Science
 |}
