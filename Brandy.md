@@ -16,6 +16,8 @@
 ! Faith || God of magic, arcane knowledge, balance and foresight. ''Not sure if that's what you meant by the role''
 |}
 
+
+
 == Motives ==
 
 Brandy's current goal is to kill anything that harms his friends, his companions, the royals, etc. It always comes with its friends ''you can make them up or take existing characters ;)'' and never leaves them behind.
