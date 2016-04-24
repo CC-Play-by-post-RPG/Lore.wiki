@@ -13,7 +13,7 @@
 |-
 ! Class || Warrior
 |-
-! Faith || God of magic, arcane knowledge, balance and foresight. ''Not sure if that's what you meant by the role''
+! Faith || God of magic, arcane knowledge, balance and foresight. 
 |}
 
 
