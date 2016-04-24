@@ -28,6 +28,8 @@ Below is a list of all characters in the play by post RPG. A character should on
 ### Pending characters
 Made a new character? Add them here.
 
+* [[G.O.L.E.M/Brandy|Brandy]]
+
 ### Retired characters
 
 * [[Brannens Chalktapper|Bran]]
