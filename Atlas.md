@@ -33,6 +33,10 @@ The inhabitants are so few that from time to time there are more visitors than l
 The reputation of the land attracts mercenaries and adventurers, supplying a great deal of the trade which barely keeps an economy moving within the village. Many of the locals are farmers who sell their excess to the visitors; traders refuse to take their wagons into such profitless and high risk territory.
 
 A few days after the undead outbreak, Elarshi was destroyed. Perhaps it will be resettled once all this is over.
+### Litlore
+A coastal town.
 
 ## Elendar
 Ruled by a corrupt king who recently died without an heir, causing uproar amongst the people. With the threat of civil war during the undead crisis, Captain Jessica Anders ordered a recall of all the kingdoms knights to help keep some resemblance of order. The rumours of the king's assassination being performed by his own guard doesn’t help either.
+
+
