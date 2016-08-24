@@ -14,6 +14,8 @@ Below is a list of all characters in the play by post RPG. A character should on
 
 ### Active characters
 
+Our current group of heroes, and current hope against the threat of the undead.
+
 * [[Arcum Sagitta|Arcum]]
 * [[Henry]]
 * [[Nicodemus 'Nico' Björn|Nico]]
@@ -31,6 +33,8 @@ Made a new character? Add them here.
 * [[G.O.L.E.M/Brandy|Brandy]]
 
 ### Retired characters
+
+Adventurers who had to leave the party do to other commitments, self-sacrifice, or for being stupid. Retired doesn't mean gone forever, even death can be circumvented, but at what price?
 
 * [[Brannens Chalktapper|Bran]]
 * [[Jacob Harrison|Jacob]]
