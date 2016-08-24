@@ -15,4 +15,4 @@ Kor is the leader of the group (if there is one) he seems to be the smartest of 
 Mello has an abnormally strong reaction to sugar and caffeine, much to the entertainment of [[Sandwich]]
 
 # Father James
-Head cleric at the temple of Tueri in Vingara
+Head cleric at the temple of Tueri in Vingara. He helped heal Sandwich after the wraith attack and provided supplies to the party after realising that they are the foretold group.
