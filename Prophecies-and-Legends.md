@@ -1,8 +1,8 @@
 # Prophecies
 ## _The_ prophecy
-"When the blade which leave no cut returns from the grave, she that sent it will abuse her domain to slay her brother. His death must be prevented by an unlikely band, else the world becomes a battle field and her inhabitants wither."
+"When the blade which leaves no cut returns from the grave, she that sent it will abuse her domain to slay her brother. His death must be prevented by an unlikely band, else the world becomes a battlefield and her inhabitants wither."
 
-#Legends
+# Legends
 ## Relics of the gods
 It is commonly believed that in olden times of need the gods gave mortals who impressed them gifts which will eventually be known as relics. If the legends are correct, then these relics were created using a portion of the god's soul. The god would sacrifice a small portion of their power to give a trusted mortal the power that they needed to avert a crisis.
 
